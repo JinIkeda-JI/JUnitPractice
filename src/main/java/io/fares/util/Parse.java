@@ -15,7 +15,7 @@ public class Parse {
         try{
             return Double.parseDouble(str);
         } catch (NumberFormatException e){
-            throw new SystemException("数値を入力して下さい。");
+            throw new SystemException("数値を入力してください。");
         }
     }
 }
